@@ -13,10 +13,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-totp.git"
+    "url": "git+https://github.com/jaredhanson/passport-totp.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-totp/issues"
+    "url": "https://github.com/jaredhanson/passport-totp/issues"
   },
   "author": {
     "name": "Jared Hanson",
